@@ -15,7 +15,9 @@ client = genai.Client(
     api_key=os.getenv("GEMINI_API_KEY")
 )
 
-DATABASE = "database/farmer_ai.db"
+DATABASE = os.path.join(app.root_path, "database", "farmer_ai.db")
+
+os.makedirs(os.path.dirname(DATABASE), exist_ok=True)
 
 
 # -------------------- Home --------------------
