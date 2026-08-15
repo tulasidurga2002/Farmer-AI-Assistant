@@ -1,0 +1,84 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - Farmer AI Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/login.css') }}">
+</head>
+
+<body>
+
+    <div class="login-page">
+
+        <div class="login-card">
+
+            <!-- Logo -->
+            <div class="logo">
+                🌾
+            </div>
+
+            <h1>Welcome Back!</h1>
+
+            <p class="subtitle">
+                Login to your Farmer AI Assistant
+            </p>
+
+
+            <!-- Login Form -->
+            <form method="POST">
+
+                <label>Email Address</label>
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+
+                <div class="forgot">
+                    <a href="/forgot-password">
+                        Forgot Password?
+                    </a>
+                </div>
+
+
+                <button type="submit">
+                    🔐 Login
+                </button>
+
+            </form>
+
+
+            <!-- Signup -->
+            <p class="signup-text">
+                Don't have an account?
+
+                <a href="/signup">
+                    Create Account
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

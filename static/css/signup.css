@@ -1,0 +1,171 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8f4;
+    min-height: 100vh;
+}
+
+.signup-page {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+}
+
+.signup-card {
+    width: 100%;
+    max-width: 480px;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 22px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.10);
+
+    text-align: center;
+}
+
+.logo {
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 18px;
+
+    background: #e8f5e9;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 38px;
+}
+
+.signup-card h1 {
+    color: #1b5e20;
+
+    font-size: 30px;
+
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #777;
+
+    font-size: 15px;
+
+    margin-bottom: 25px;
+}
+
+form {
+    text-align: left;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 9px;
+}
+
+label {
+    color: #333;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin-top: 7px;
+}
+
+input {
+    width: 100%;
+
+    padding: 13px;
+
+    border: 1px solid #d5d5d5;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #2e7d32;
+
+    box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.10);
+}
+
+button {
+    width: 100%;
+
+    padding: 14px;
+
+    margin-top: 16px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #2e7d32;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1b5e20;
+
+    transform: translateY(-1px);
+}
+
+.login-text {
+    margin-top: 22px;
+
+    color: #777;
+
+    font-size: 14px;
+}
+
+.login-text a {
+    color: #2e7d32;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+.login-text a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 500px) {
+
+    .signup-card {
+        padding: 30px 22px;
+    }
+
+    .signup-card h1 {
+        font-size: 26px;
+    }
+}

@@ -1,0 +1,87 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Chat - Farmer AI Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/chatbot.css') }}">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            🌾 <span>Farmer AI</span>
+        </div>
+
+        <nav>
+            <a href="/dashboard">🏠 Dashboard</a>
+            <a href="/chatbot" class="active">💬 AI Chat</a>
+            <a href="/weather">🌤️ Weather</a>
+            <a href="/crop">🌱 Crop Recommendation</a>
+            <a href="/disease">🐛 Disease Detection</a>
+            <a href="/market">💰 Market Prices</a>
+            <a href="/schemes">📢 Government Schemes</a>
+            <a href="/logout">🚪 Logout</a>
+        </nav>
+
+    </aside>
+
+
+    <!-- Main Chat Area -->
+    <main class="chat-container">
+
+        <div class="chat-header">
+            <h1>💬 Farmer AI Chat</h1>
+
+            <p>
+                Ask questions about farming, crops, weather and agriculture.
+            </p>
+        </div>
+
+
+        <!-- Messages -->
+        <div id="chat-box" class="chat-box">
+
+            <div class="message bot-message">
+                <strong>🌾 Farmer AI:</strong>
+
+                <p>
+                    Hello! 👋 I am Farmer AI Assistant.
+                    How can I help you with farming today?
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- Input Area -->
+        <div class="chat-input-area">
+
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Ask your farming question..."
+                autocomplete="off"
+            >
+
+            <button onclick="sendMessage()">
+                Send
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <script src="{{ url_for('static', filename='js/chatbot.js') }}"></script>
+
+</body>
+
+</html>

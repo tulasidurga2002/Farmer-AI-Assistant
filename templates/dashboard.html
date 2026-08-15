@@ -1,0 +1,260 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - Farmer AI Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            🌾 <span>Farmer AI</span>
+        </div>
+
+        <nav>
+
+            <a href="/dashboard" class="active">
+                🏠 <span>Dashboard</span>
+            </a>
+
+            <a href="/chatbot">
+                🤖 <span>AI Chat</span>
+            </a>
+
+            <a href="/weather">
+                🌤️ <span>Weather</span>
+            </a>
+
+            <a href="/crop">
+                🌱 <span>Crop Recommendation</span>
+            </a>
+
+            <a href="/disease">
+                🐛 <span>Disease Detection</span>
+            </a>
+
+            <a href="/market">
+                💰 <span>Market Prices</span>
+            </a>
+
+            <a href="/schemes">
+                📢 <span>Government Schemes</span>
+            </a>
+
+            <a href="/logout" class="logout">
+                🚪 <span>Logout</span>
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+
+            <div>
+                <h1>Welcome to Farmer AI 🌾</h1>
+
+                <p>
+                    Your smart assistant for modern farming.
+                </p>
+            </div>
+
+            <div class="profile">
+                👨‍🌾
+            </div>
+
+        </header>
+
+
+        <!-- Welcome Card -->
+        <section class="welcome-card">
+
+            <div>
+
+                <h2>Grow Smarter with Farmer AI</h2>
+
+                <p>
+                    Get intelligent farming assistance for crops,
+                    weather, diseases, markets and government schemes.
+                </p>
+
+                <a href="/chatbot" class="primary-btn">
+                    🤖 Ask Farmer AI
+                </a>
+
+            </div>
+
+            <div class="welcome-icon">
+                🌾
+            </div>
+
+        </section>
+
+
+        <!-- Features -->
+        <h2 class="section-title">
+            Farming Assistant
+        </h2>
+
+
+        <section class="feature-grid">
+
+
+            <!-- Weather -->
+            <a href="/weather" class="feature-card">
+
+                <div class="card-icon weather-icon">
+                    🌤️
+                </div>
+
+                <h3>Weather</h3>
+
+                <p>
+                    Check current weather information
+                    for your location.
+                </p>
+
+                <span>
+                    Check Weather →
+                </span>
+
+            </a>
+
+
+            <!-- Crop -->
+            <a href="/crop" class="feature-card">
+
+                <div class="card-icon crop-icon">
+                    🌱
+                </div>
+
+                <h3>Crop Recommendation</h3>
+
+                <p>
+                    Get suitable crop suggestions
+                    based on farming conditions.
+                </p>
+
+                <span>
+                    Recommend Crop →
+                </span>
+
+            </a>
+
+
+            <!-- Disease -->
+            <a href="/disease" class="feature-card">
+
+                <div class="card-icon disease-icon">
+                    🐛
+                </div>
+
+                <h3>Disease Detection</h3>
+
+                <p>
+                    Identify possible crop diseases
+                    from symptoms.
+                </p>
+
+                <span>
+                    Detect Disease →
+                </span>
+
+            </a>
+
+
+            <!-- Market -->
+            <a href="/market" class="feature-card">
+
+                <div class="card-icon market-icon">
+                    💰
+                </div>
+
+                <h3>Market Prices</h3>
+
+                <p>
+                    Get brief information about
+                    crop market prices.
+                </p>
+
+                <span>
+                    Check Market →
+                </span>
+
+            </a>
+
+
+            <!-- Schemes -->
+            <a href="/schemes" class="feature-card">
+
+                <div class="card-icon scheme-icon">
+                    📢
+                </div>
+
+                <h3>Government Schemes</h3>
+
+                <p>
+                    Learn about agricultural
+                    government schemes.
+                </p>
+
+                <span>
+                    Explore Schemes →
+                </span>
+
+            </a>
+
+
+            <!-- AI Chat -->
+            <a href="/chatbot" class="feature-card ai-card">
+
+                <div class="card-icon">
+                    🤖
+                </div>
+
+                <h3>AI Chat Assistant</h3>
+
+                <p>
+                    Ask Farmer AI your farming
+                    questions anytime.
+                </p>
+
+                <span>
+                    Start Chat →
+                </span>
+
+            </a>
+
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+
+            <p>
+                🌾 Farmer AI Assistant
+                | Smart Technology for Modern Agriculture
+            </p>
+
+        </footer>
+
+    </main>
+
+</body>
+
+</html>

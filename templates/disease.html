@@ -1,0 +1,64 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Disease Detection - Farmer AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/disease.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🐛 Crop Disease Detection</h1>
+
+    <p>Enter the crop name and symptoms to identify a possible disease.</p>
+
+    <form method="POST">
+
+        <label>🌱 Crop Name</label>
+
+        <input
+            type="text"
+            name="crop_name"
+            placeholder="Example: Tomato"
+            required
+        >
+
+        <label>🔍 Symptoms</label>
+
+        <textarea
+            name="symptoms"
+            placeholder="Example: Yellow leaves and brown spots"
+            required
+        ></textarea>
+
+        <button type="submit">
+            🔍 Detect Disease
+        </button>
+
+    </form>
+
+    {% if result %}
+
+    <div class="result">
+
+        <h2>🩺 Result</h2>
+
+        <p>{{ result }}</p>
+
+    </div>
+
+    {% endif %}
+
+</div>
+
+</body>
+</html>

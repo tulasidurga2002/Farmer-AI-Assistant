@@ -1,0 +1,65 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Market Prices - Farmer AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/market.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>💰 Market Prices</h1>
+
+    <p>Enter a crop and market location to get brief market information.</p>
+
+    <form method="POST">
+
+        <label>🌾 Crop Name</label>
+
+        <input
+            type="text"
+            name="crop_name"
+            placeholder="Example: Rice"
+            required
+        >
+
+        <label>📍 Market Location</label>
+
+        <input
+            type="text"
+            name="location"
+            placeholder="Example: Kakinada"
+            required
+        >
+
+        <button type="submit">
+            💰 Check Market
+        </button>
+
+    </form>
+
+    {% if result %}
+
+    <div class="result">
+
+        <h2>📊 Market Information</h2>
+
+        <p>{{ result }}</p>
+
+    </div>
+
+    {% endif %}
+
+</div>
+
+</body>
+</html>

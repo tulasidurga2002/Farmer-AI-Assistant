@@ -1,0 +1,135 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Crop Recommendation - Farmer AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/crop.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🌱 Crop Recommendation</h1>
+
+    <p>Enter your soil, location and season to get a suitable crop recommendation.</p>
+
+
+    <form id="cropForm">
+
+        <label>🌱 Soil Type</label>
+
+        <input
+            type="text"
+            id="soil"
+            placeholder="Example: Black Soil"
+            required
+        >
+
+
+        <label>📍 Location</label>
+
+        <input
+            type="text"
+            id="location"
+            placeholder="Example: Kakinada"
+            required
+        >
+
+
+        <label>🌦️ Season</label>
+
+        <input
+            type="text"
+            id="season"
+            placeholder="Example: Kharif"
+            required
+        >
+
+
+        <button type="submit">
+            🌱 Recommend Crop
+        </button>
+
+    </form>
+
+
+    <div id="result" class="result"></div>
+
+</div>
+
+
+<script>
+
+document.getElementById("cropForm").addEventListener("submit", getCrop);
+
+
+async function getCrop(event) {
+
+    event.preventDefault();
+
+    const soil = document.getElementById("soil").value.trim();
+    const location = document.getElementById("location").value.trim();
+    const season = document.getElementById("season").value.trim();
+
+    const result = document.getElementById("result");
+
+    result.innerHTML = "⏳ Getting recommendation...";
+
+
+    try {
+
+        const response = await fetch("/crop-recommendation", {
+
+            method: "POST",
+
+            headers: {
+                "Content-Type": "application/json"
+            },
+
+            body: JSON.stringify({
+                soil: soil,
+                location: location,
+                season: season
+            })
+
+        });
+
+
+        const data = await response.json();
+
+
+        if (data.recommendation) {
+
+            result.innerHTML =
+                "<h2>🌾 Recommendation</h2>" +
+                "<p>" + data.recommendation + "</p>";
+
+        } else {
+
+            result.innerHTML =
+                "<p>" + data.error + "</p>";
+
+        }
+
+    } catch (error) {
+
+        console.error(error);
+
+        result.innerHTML =
+            "<p>❌ Unable to get recommendation right now.</p>";
+    }
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Government Schemes - Farmer AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/schemes.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📢 Government Schemes</h1>
+
+    <p>Enter a government farming scheme to get a short explanation.</p>
+
+    <form method="POST">
+
+        <label>📋 Scheme Name</label>
+
+        <input
+            type="text"
+            name="scheme"
+            placeholder="Example: PM-KISAN"
+            required
+        >
+
+        <button type="submit">
+            📢 Check Scheme
+        </button>
+
+    </form>
+
+    {% if result %}
+
+    <div class="result">
+
+        <h2>📋 Scheme Information</h2>
+
+        <p>{{ result }}</p>
+
+    </div>
+
+    {% endif %}
+
+</div>
+
+</body>
+</html>
