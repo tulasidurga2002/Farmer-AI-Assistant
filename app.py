@@ -24,6 +24,7 @@ client = genai.Client(
 # ============================================================
 
 DATABASE = os.path.join(
+    
     app.root_path,
     "database",
     "farmer_ai.db"
